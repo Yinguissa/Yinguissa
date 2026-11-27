@@ -10,7 +10,7 @@
   <a href="https://www.instagram.com/alphaibrahimyinguissa/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-B12E71?style=for-the-badge"></a>
 </p>
 
-I build the Spring Boot API and Angular web app for **Movely**, a vehicle marketplace in Guinea. On mobile, I work with Flutter and Dart on **E-Cash** delivery tracking.
+
 
 ## Tech Stack
 
