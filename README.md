@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Yinguissa 👋
 
-<!--
-**Yinguissa/Yinguissa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## GitHub Stats
 
-Here are some ideas to get you started:
+![Public GitHub statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yinguissa&theme=tokyonight)
+![Languages in my public repositories](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yinguissa&theme=tokyonight)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contribution Snake
+
+![Purple snake following my GitHub contributions](https://raw.githubusercontent.com/Yinguissa/Yinguissa/output/snake.svg)
+
+## Contribution Graph
+
+![Yinguissa's recent GitHub contributions](https://github-readme-activity-graph.vercel.app/graph?username=Yinguissa&bg_color=1a1b27&color=38bdae&line=00d9ff&point=ffffff&hide_border=true)
