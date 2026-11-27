@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alpha-ibrahima-yinguissa-barry-97a234262/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="https://drive.google.com/file/d/1nPk66OVNpnaxzVIht2hVvlyMsnflUwh3/view?usp=sharing"><img alt="View Résumé" src="https://img.shields.io/badge/View%20R%C3%A9sum%C3%A9-096C60?style=for-the-badge"></a>
   <a href="https://alphaibrahimayinguissabarry.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-CF482D?style=for-the-badge"></a>
   <a href="mailto:alphaibrahimayinguissa@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-B33C2E?style=for-the-badge"></a>
   <a href="https://www.instagram.com/alphaibrahimyinguissa/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-B12E71?style=for-the-badge"></a>
